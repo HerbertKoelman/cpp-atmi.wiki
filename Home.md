@@ -1,3 +1,3 @@
 Welcome to the atmi++ wiki!
 
-ATMI++ is a C++ wrapper of the Tuxedo's ATMI library. 
+ATMI++ is a C++ wrapper of Tuxedo's ATMI library. 
