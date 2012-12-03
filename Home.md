@@ -1,4 +1,4 @@
-### ATMI++ is a C++ wrapper of Tuxedo's ATMI library. 
+## ATMI++ is a C++ wrapper of Tuxedo's ATMI library. 
 
 The ATMI library comes as a set of libraries, ATMI++ offers a c++ wrapping of these libraries. Using c++ makes it easier to write Tuxedo transactions. You can download a binary version v2.1 for linux here. The API documentation is available here.
 
