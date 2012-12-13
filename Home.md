@@ -12,3 +12,5 @@ ATMI++ is a set of 3 libraries :
 * libatmi++.a
 * libcltatmi++.a
 * libfml++.a
+
+Plus a library of utility classes (libatmiutl++.a) which implements goodies such as Threading and Socket handling.
