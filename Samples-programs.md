@@ -1,7 +1,7 @@
-# Building and using the samples
+## Building and using the samples
 
-## Tuxedo client samples
+### Tuxedo client samples
 
-## Tuxedo server samples
+### Tuxedo server samples
 
-## Utility classes samples 
+### Utility classes samples 
