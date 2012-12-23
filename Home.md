@@ -16,3 +16,7 @@ ATMI++ is a set of 3 libraries :
 Plus a library of utility classes (libatmiutl++.a) which implements goodies such as Threading and Socket handling.
 
 _Tuxedo can be downloaded [here](http://www.oracle.com/technetwork/middleware/tuxedo/downloads/index.html)._
+
+## Sample client and server programs
+
+This library comes with a set of samples that are used to debug and demonstrate how this material can be used (more [here](Samples programs)). 
