@@ -19,4 +19,4 @@ _Tuxedo can be downloaded [here](http://www.oracle.com/technetwork/middleware/tu
 
 ## Sample client and server programs
 
-This library comes with a set of samples that are used to debug and demonstrate how this material can be used (more [here](Samples programs)). Of course this meant for dinosaurs like me who are still using this old stuff :-) .
+This library comes with a set of samples that are used to debug and demonstrate how this material can be used (more [here](Samples programs)). Of course this is meant for dinosaurs like me who are still using this old stuff :-) .
